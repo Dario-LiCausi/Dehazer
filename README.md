@@ -10,6 +10,11 @@ A free, open-source, local-first web app that helps ADHD and autistic adults **c
 - **Pause cues:** Settings, Cues. Pause for 1 week, 1 month or until you resume. The Remember card stays hidden and your cues wait. They come back one at a time after the pause. Off by default.
 - **Look:** Honey and pine is the default: oat page, ivory cards, pine buttons. The v0.6 warm look (kept for one release) and a Plain look are in Settings. There is no motion and no sound in any look.
 
+## Chapter floor (tool, off by default)
+Settings, Tools. Pick one goal and a length of 7, 30 or 90 days. Each day you do a step, one crooked tile clicks into place. A step can be made smaller, changed or left for another day. Missed days lose nothing. Dated notes form a small tree, and your own reason can come back when you rest. Steps come from two built-in lists or your own words: there is no AI in it.
+
+![Chapter floor: a tiled floor with one crooked tile above today's step](docs/screens/chapter-floor.png)
+
 ## Screenshots
 ![Home on a wide screen: capture box, Now card, Up next, all items](docs/screens/home.png)
 ![Phone width, light (Honey and pine)](docs/screens/phone.png)

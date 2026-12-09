@@ -238,7 +238,7 @@ export function mount(doc, store, env = {}) {
   });
   sform.addEventListener('submit', () => { if (!dlg.showModal) dlg.removeAttribute('open'); });
 
-  mountTools(doc, storage);
+  mountTools(doc, storage, { store, changed: render, now });
 
   // "What changed": once after an update, never for a new user.
   if (whatsNewDue(storage)) {

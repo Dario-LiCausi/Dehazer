@@ -31,3 +31,8 @@ Not built yet. Ordered by when we think about them, not by promise.
 - Open an `nd-review` issue with docs/nd-review-v0.7.md and get one neurodivergent reviewer pass.
 - After one release, remove the "Old warm look (v0.6)" option.
 - DONE 2026-11-23 (m12-screens): Tools, Show this, Call panel, Doctor sheet and More screenshots retaken in the new look.
+
+## Chapter floor, next
+- Include the floor and the tree in Export and Import.
+- Get one `nd-review` pass: crooked tiles can bother some people. Add a "straight tiles only" setting.
+- Optional AI help to break a goal into steps. Needs a clear consent screen.

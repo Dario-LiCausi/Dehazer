@@ -1,8 +1,9 @@
 // Tools shelf UI. Called once from mount(). With every tool off, the page shows no new control.
 import { TOOLS, loadTools, saveTools, cleanMessage, MAX_SHOW, buildScript, CALL_FIELDS, MAX_FIELD, beforeHangUp, buildSheet, checkSheet } from './tools.js';
 import { MSG } from './messages.js';
+import { mountFloor } from './floor-ui.js';
 
-export function mountTools(doc, storage) {
+export function mountTools(doc, storage, app = {}) {
   const $ = (id) => doc.getElementById(id);
   const open = (d) => { if (d.showModal) d.showModal(); else d.setAttribute('open', ''); };
   const shut = (d) => { if (d.close) d.close(); else d.removeAttribute('open'); };
@@ -57,7 +58,7 @@ export function mountTools(doc, storage) {
   sd.addEventListener('close', finishShow); // Esc fires close too
   doc.defaultView?.addEventListener('pagehide', clear);
   $('tools-close').addEventListener('click', () => shut(tdlg));
-  tdlg.addEventListener('close', () => { if (!sd.open && !cd.open && !dd.open) toTools(); });
+  tdlg.addEventListener('close', () => { if (!sd.open && !cd.open && !dd.open && !$('floor-dialog').open) toTools(); });
 
   // Call panel. Same rules: memory only, cleared on close, focus returns to the Tools button.
   const cd = $('call-dialog'); const cbig = $('call-big'); const inputs = {};
@@ -121,7 +122,9 @@ export function mountTools(doc, storage) {
   dd.addEventListener('close', finishDoc);
   doc.defaultView?.addEventListener('pagehide', docClear);
 
+  const floor = mountFloor(doc, storage, app);
   const openers = {
+    floor: () => floor.open(),
     doctor: () => { docClear(); docEdit(); open(dd); dins.reason.focus(); },
     call: () => { callClear(); callEdit(); open(cd); inputs.who.focus(); },
     show: () => { clear(); showEdit(MSG.showLabel); open(sd); text.focus(); } };

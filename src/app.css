@@ -146,3 +146,12 @@ dialog.show { max-width: none; width: calc(100% - 1rem); }
   html[data-printing="doctor"] #doctor-dialog { position: static; border: 0; width: auto; max-width: none; padding: 0; color: #000; background: #fff; }
   html[data-printing="doctor"] #doctor-dialog .actions, html[data-printing="doctor"] #doctor-dialog .hint, html[data-printing="doctor"] #doc-edit { display: none; }
 }
+
+/* Chapter floor (tool, off by default) */
+.floor-art { display: block; width: 100%; max-width: 22rem; margin: 0 auto; }
+button.floor-task { display: block; width: 100%; text-align: start; margin-block: var(--space-2); padding-block: var(--space-2); }
+.floor-why { margin-block: var(--space-3); }
+.floor-tree, .floor-tree ul { list-style: none; margin: 0; padding-inline-start: var(--space-3); border-inline-start: 3px solid var(--accent); }
+.floor-tree p { margin: 0 0 var(--space-3); overflow-wrap: anywhere; }
+#floor-body label { display: block; }
+#floor-body label input[type="radio"], #floor-body label input[type="checkbox"] { vertical-align: middle; }

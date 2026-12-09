@@ -3,6 +3,7 @@ export const TOOLS = [
   { id: 'show', name: 'Show this', blurb: 'Type a message and show it in very large letters to another person.' },
   { id: 'call', name: 'Call panel', blurb: 'Fill in a few boxes before a phone call. Get a short script to read, and a list to check before you hang up.' },
   { id: 'doctor', name: 'Doctor sheet', blurb: 'Fill in a few boxes before a visit. Get a one-page sheet to read out, hand over or print.' },
+  { id: 'floor', name: 'Chapter floor', blurb: 'Pick one goal. Each day you work on it, one crooked tile clicks into place. Keep dated notes about why.' },
 ];
 export const MAX_SHOW = 500;
 const KEY = 'dehazer.tools';

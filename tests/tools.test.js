@@ -19,7 +19,7 @@ test('blocked storage does not throw', () => {
 });
 test('round trip; order follows the registry', () => {
   const s = mem(); saveTools(s, ['show']); assert.deepEqual(loadTools(s), ['show']);
-  assert.deepEqual(TOOLS.map((t) => t.id), ['show', 'call', 'doctor']);
+  assert.deepEqual(TOOLS.map((t) => t.id), ['show', 'call', 'doctor', 'floor']);
   const s2 = mem(); s2.setItem('dehazer.tools', JSON.stringify(['call', 'show'])); assert.deepEqual(loadTools(s2), ['show', 'call']); // doctor not saved, so not on
 });
 test('message cleaning: trims, limits to 500, keeps line breaks', () => {
